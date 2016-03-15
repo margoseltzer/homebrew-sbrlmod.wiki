@@ -1,1 +1,3 @@
 Welcome to the sbrlmod-brew wiki!
+
+The source code for scalable bayesian rule lists is available as a C-library, with or without R language bindings. There is a brew tap for easy installation on MacOS and a PPA for easy installation on Linux. If you want to download and install the library manually, it is available here.  The library depends on the GNU multiprecision library (GMP) and the GNU Scientific Library (gsl).

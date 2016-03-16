@@ -5,7 +5,7 @@ The source code for scalable bayesian rule lists is available as a C-library, wi
 ## Using brew to install on OSX
 The following commands should download and install brew and all its dependencies:
 
-`brew tap margoseltzer/sbrlmod`
-`brew install sbrlmod`
+`brew tap margoseltzer/sbrlmod
+brew install sbrlmod`
 
 At this point, you should find the a test program, `sbrlmod`, has been installed in `/usr/local/bin` and the library `libsbrlmod-VERSION.dylib` has been installed in `/usr/local/lib`.
